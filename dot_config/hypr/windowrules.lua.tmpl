@@ -1,6 +1,6 @@
 hl.window_rule({ match = { class = "org.kde.kdeconnect.app" }, float = true })
 hl.window_rule({ match = { class = "blueman-manager" }, float = true })
-hl.window_rule({ match = { class = "thunar" }, float = true })
+hl.window_rule({ match = { class = "thunar" }, float = true, size = "1200 750", center = true })
 hl.window_rule({ match = { class = "nm-connection-editor" }, float = true })
 hl.window_rule({ match = { class = "engrampa" }, float = true })
 hl.window_rule({ match = { class = "org.pulseaudio.pavucontrol" }, float = true })
@@ -8,12 +8,6 @@ hl.window_rule({ match = { class = "org.gnome.Calendar" }, float = true })
 hl.window_rule({ match = { class = "xdg-desktop-portal-gtk", title = "(?i).*pick files.*" }, float = true })
 hl.window_rule({ match = { class = "nm-openconnect-auth-dialog" }, float = true })
 hl.window_rule({ match = { class = "steam", title = "Friends List" }, float = true })
-
-hl.window_rule({
-	name = "thunar-noscreenshare",
-	match = { class = "thunar" },
-	no_screen_share = true,
-})
 
 hl.window_rule({ match = { class = "discord", workspace = "8 silent" } })
 hl.window_rule({ match = { class = "steam", workspace = "9 silent" } })
